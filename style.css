@@ -1,0 +1,737 @@
+
+/* =====================================
+   THIRUNNELLI TRAVELS
+   COMPLETE WEBSITE STYLING
+===================================== */
+
+
+/* GENERAL SETTINGS */
+
+:root {
+    --navy: #101c2d;
+    --gold: #c9a66b;
+    --light-gold: #e4c991;
+    --white: #ffffff;
+    --grey: #f5f5f5;
+    --dark-grey: #555;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: var(--navy);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section {
+    padding: 90px 0;
+}
+
+
+/* HEADER */
+
+.header {
+    background: var(--navy);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+}
+
+.navbar {
+    min-height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: var(--white);
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    line-height: 1.2;
+}
+
+.logo span {
+    display: block;
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 5px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--white);
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.nav-links .nav-booking {
+    background: var(--gold);
+    color: var(--navy);
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-weight: 700;
+}
+
+.nav-links .nav-booking:hover {
+    background: var(--light-gold);
+    color: var(--navy);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 620px;
+    background:
+        linear-gradient(rgba(10,20,35,0.55),
+                        rgba(10,20,35,0.7)),
+        url("images/thirunnelli-banner.png");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    color: white;
+}
+
+.subtitle {
+    color: var(--gold);
+    font-weight: 700;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 75px);
+    line-height: 1.15;
+    max-width: 750px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+    display: block;
+}
+
+.hero-description {
+    font-size: 18px;
+    max-width: 550px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    padding: 13px 27px;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.btn-gold {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+.btn-gold:hover {
+    background: var(--light-gold);
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    border-color: white;
+    color: white;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--navy);
+}
+
+.btn-dark {
+    background: var(--navy);
+    color: white;
+}
+
+.btn-dark:hover {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+
+/* SECTION HEADINGS */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading h2,
+.about-content h2,
+.vehicle-content h2 {
+    font-size: clamp(30px, 4vw, 43px);
+    line-height: 1.25;
+    margin-bottom: 15px;
+}
+
+.section-heading > p:last-child {
+    color: var(--dark-grey);
+}
+
+
+/* ABOUT */
+
+.about {
+    background: white;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    height: 410px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.about-content h2 span {
+    color: var(--gold);
+}
+
+.about-content p {
+    color: var(--dark-grey);
+    margin-bottom: 20px;
+}
+
+
+/* SERVICES */
+
+.services {
+    background: var(--grey);
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.service-card {
+    background: white;
+    padding: 32px 22px;
+    border-radius: 7px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+}
+
+.service-icon {
+    font-size: 32px;
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    margin-bottom: 10px;
+}
+
+.service-card p {
+    font-size: 14px;
+    color: var(--dark-grey);
+}
+
+
+/* VEHICLE */
+
+.vehicle-section {
+    background: var(--navy);
+    color: white;
+    padding: 90px 0;
+}
+
+.vehicle-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.vehicle-content > p:not(.subtitle) {
+    color: #ddd;
+    margin-bottom: 25px;
+}
+
+.vehicle-details {
+    display: flex;
+    gap: 35px;
+    margin: 30px 0;
+}
+
+.vehicle-details div {
+    display: flex;
+    flex-direction: column;
+}
+
+.vehicle-details strong {
+    color: var(--gold);
+    font-size: 28px;
+}
+
+.vehicle-details span {
+    font-size: 13px;
+    color: #ddd;
+}
+
+.vehicle-image img {
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
+/* WHY CHOOSE US */
+
+.why-us {
+    background: white;
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.why-card {
+    padding: 28px 20px;
+    border-left: 3px solid var(--gold);
+    background: var(--grey);
+}
+
+.why-card h3 {
+    margin-bottom: 10px;
+}
+
+.why-card p {
+    color: var(--dark-grey);
+    font-size: 14px;
+}
+
+
+/* GALLERY */
+
+.gallery {
+    background: var(--grey);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.02);
+}
+
+
+/* FORMS */
+
+.enquiry-section {
+    background: white;
+}
+
+.booking-section {
+    background: var(--grey);
+}
+
+.form-container {
+    max-width: 850px;
+}
+
+.travel-form {
+    background: white;
+    padding: 40px;
+    border-radius: 9px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.06);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 14px;
+    background: white;
+    color: var(--navy);
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 2px rgba(201,166,107,0.12);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-subheading {
+    font-size: 18px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 12px;
+    margin: 25px 0 20px;
+}
+
+.form-subheading:first-child {
+    margin-top: 0;
+}
+
+.form-button {
+    width: 100%;
+    margin-top: 28px;
+    border: none;
+    font-family: inherit;
+}
+
+.booking-vehicle {
+    text-align: center;
+    background: var(--navy);
+    color: white;
+    padding: 20px;
+    border-radius: 7px;
+    margin-bottom: 25px;
+}
+
+.booking-vehicle h3 {
+    color: var(--gold);
+    font-size: 22px;
+}
+
+.booking-vehicle p {
+    font-size: 14px;
+}
+
+.booking-notice {
+    background: #fff8e9;
+    border-left: 4px solid var(--gold);
+    padding: 18px;
+    margin-top: 25px;
+    font-size: 14px;
+    color: #59472b;
+}
+
+
+/* CONTACT */
+
+.contact-section {
+    background: var(--navy);
+    color: white;
+}
+
+.contact-section .section-heading > p:last-child {
+    color: #ddd;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.contact-card {
+    background: #192b42;
+    padding: 30px;
+    border-radius: 7px;
+}
+
+.contact-card h3 {
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.contact-card p {
+    margin-bottom: 10px;
+}
+
+.contact-card a:not(.btn):hover {
+    color: var(--gold);
+}
+
+
+/* FOOTER */
+
+.footer {
+    background: #091321;
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.footer-logo {
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.footer > .container > p {
+    color: #bbb;
+    font-size: 14px;
+}
+
+.copyright {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #263548;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .service-grid,
+    .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-grid,
+    .vehicle-grid {
+        gap: 30px;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .section {
+        padding: 65px 0;
+    }
+
+    .navbar {
+        min-height: 70px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: var(--navy);
+        flex-direction: column;
+        align-items: stretch;
+        padding: 20px 5%;
+        gap: 0;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li a {
+        display: block;
+        padding: 12px 0;
+    }
+
+    .nav-links .nav-booking {
+        display: inline-block;
+        padding: 10px 18px;
+        margin-top: 8px;
+    }
+
+    .hero {
+        min-height: 540px;
+        background-position: center;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .about-grid,
+    .vehicle-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image img {
+        height: 280px;
+    }
+
+    .vehicle-image img {
+        height: 270px;
+    }
+
+    .service-grid,
+    .why-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid img {
+        height: 260px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .travel-form {
+        padding: 25px 18px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .service-grid,
+    .why-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .full-width {
+        grid-column: auto;
+    }
+
+    .vehicle-details {
+        gap: 20px;
+    }
+
+}
